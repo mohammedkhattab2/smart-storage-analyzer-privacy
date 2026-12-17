@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated: January 7, 2025**
+**Last Updated: December 17, 2026**
 
 ## Introduction
 
@@ -27,14 +27,12 @@ We believe in transparency and want you to understand that **Smart Storage Analy
 
 Smart Storage Analyzer is built on a foundation of privacy. Here's what we **DON'T** do:
 
-- ❌ **We do NOT collect any personal information**
-- ❌ **We do NOT track your usage or behavior**
-- ❌ **We do NOT share data with third parties**
-- ❌ **We do NOT use analytics services**
-- ❌ **We do NOT display advertisements**
+- ❌ **We do NOT collect any personal information ourselves**
 - ❌ **We do NOT require user accounts or registration**
-- ❌ **We do NOT access your contacts, photos, or personal files**
-- ❌ **We do NOT connect to the internet for data transmission**
+- ❌ **We do NOT access your contacts**
+- ❌ **We do NOT upload your files anywhere**
+
+The app does display advertisements served by Google AdMob. The Google Mobile Ads SDK automatically collects and shares some device and usage data for advertising purposes, as described in the [Advertising](#advertising) section below.
 
 ## How Smart Storage Analyzer Works
 
@@ -47,14 +45,15 @@ All features of Smart Storage Analyzer operate entirely on your device:
 - **Statistics Generation**: All statistics and charts are generated on your device
 - **Data Storage**: Any preferences or settings are stored locally on your device
 
-### No Data Transmission
+### Your Files Stay on Your Device
 
-Smart Storage Analyzer does not transmit any data from your device:
+The files Smart Storage Analyzer analyzes and cleans are processed entirely on your device:
 
-- No cloud services are used
-- No external servers are contacted
-- No information leaves your device
-- All operations are performed offline
+- No cloud services are used for your files
+- Your files are never uploaded or shared
+- Storage analysis and cleanup work offline
+
+The only data that leaves your device is the advertising data collected by the Google Mobile Ads SDK, described below.
 
 ## Permissions We Request
 
@@ -68,38 +67,44 @@ Smart Storage Analyzer requests the following permissions to function:
 
 This permission is essential for the app's core functionality and is used solely to provide you with storage analysis features.
 
+## Advertising
+
+This app displays ads served by Google AdMob. The Google Mobile Ads SDK automatically collects and shares:
+
+- Your device's IP address, which may be used to estimate general (approximate) location
+- App interaction information, such as app opens, taps, and ad views
+- Diagnostic information, such as app launch time, hang rate, and energy usage
+- Device identifiers, such as the Android advertising ID and app set ID
+
+This data is used for advertising, analytics, and fraud prevention, security, and compliance purposes, and is encrypted in transit. Where required by law, the app asks for your consent before requesting ads. You can reset or delete your advertising ID at any time in your device settings (Settings > Privacy > Ads on most Android devices), and you can opt out of personalized ads there as well.
+
+The files this app analyzes and cleans are processed entirely on your device and are never uploaded or shared.
+
 ## Data Security
 
-Since Smart Storage Analyzer doesn't collect or transmit any data, your information is inherently secure:
-
-- ✅ **No risk of data breaches** as no data is stored on external servers
-- ✅ **No risk of unauthorized access** as all processing is local
-- ✅ **No risk of data interception** as no data is transmitted
-- ✅ **Your storage information never leaves your device**
+- ✅ **Your files never leave your device** — all storage analysis and cleanup is local
+- ✅ **No accounts, no servers of ours** — we do not store your data anywhere
+- ✅ **Advertising data is encrypted in transit** by the Google Mobile Ads SDK
 
 ## User Rights
 
-As we don't collect any personal data, traditional data rights (access, deletion, portability) don't apply. However, you always have control:
+We don't collect personal data ourselves and the app has no accounts, so there is no account data to access or delete with us. You always have control:
 
 - **Complete Control**: You can revoke storage permissions at any time through your device settings
-- **Immediate Effect**: Revoking permissions immediately stops the app from accessing your storage
+- **Advertising ID**: You can reset or delete your advertising ID in your device settings at any time
 - **No Residual Data**: Uninstalling the app removes all locally stored preferences
 
 ## Children's Privacy
 
-Smart Storage Analyzer does not knowingly collect information from anyone, including children under the age of 13. The app operates the same way for all users - with complete privacy.
+Smart Storage Analyzer is not directed at children under the age of 13, and we do not knowingly collect personal information from children.
 
 ## Third-Party Services
 
-Smart Storage Analyzer does not integrate with any third-party services:
+Smart Storage Analyzer integrates one third-party service:
 
-- ✅ No advertising networks
-- ✅ No analytics platforms
-- ✅ No social media integrations
-- ✅ No payment processors
-- ✅ No crash reporting services
+- **Google AdMob** (Google Mobile Ads SDK) for advertising, as described in the [Advertising](#advertising) section above. Google's handling of that data is governed by [Google's Privacy Policy](https://policies.google.com/privacy).
 
-The app is completely self-contained and independent.
+The app has no social media integrations, no payment processors, and no crash reporting services.
 
 ## Changes to This Privacy Policy
 
@@ -121,13 +126,13 @@ If you have any questions, concerns, or suggestions regarding this Privacy Polic
 
 📧 **Email**: dimakhattab2017@gmail.com
 
-👤 **Developer**: Dima Khattab
+👤 **Developer**: Mohammed Khattab
 
 ## Additional Commitments
 
 We pledge to:
 
-1. **Never monetize your data** - Even though we don't collect it
+1. **Your files are never monetized or uploaded** - analysis and cleanup stay on your device
 2. **Maintain privacy-first design** - Any new features will respect your privacy
 3. **Be transparent** - Any changes to privacy practices will be clearly communicated
 4. **Respect your device** - Minimal resource usage and battery consumption
@@ -141,21 +146,20 @@ While Smart Storage Analyzer doesn't collect personal data, we design our app to
 - **Children's Online Privacy Protection Act (COPPA)** - United States
 - **Other regional privacy laws**
 
-By not collecting data in the first place, we ensure the highest level of compliance.
+Advertising data collected by the Google Mobile Ads SDK is handled under Google's privacy and consent frameworks, including consent prompts where required by law.
 
 ---
 
 ## Summary
 
 **Smart Storage Analyzer is a privacy-focused storage analysis tool that:**
-- ✅ Works entirely offline
-- ✅ Doesn't collect any personal data
-- ✅ Doesn't track your usage
-- ✅ Doesn't share any information
-- ✅ Respects your privacy completely
+- ✅ Analyzes and cleans your files entirely on your device
+- ✅ Never uploads your files
+- ✅ Has no accounts and collects no personal data itself
+- ✅ Shows ads through Google AdMob, with the advertising data described above
 
 **Your storage data is yours alone, and it stays that way.**
 
 ---
 
-*This privacy policy was last updated on January 7, 2025*
+*This privacy policy was last updated on December 17, 2026*
